@@ -1,0 +1,10 @@
+# Scripts locales de despliegue hacia máquina virtual
+subir_a_linux.ps1
+
+# Archivos temporales de Office y sistema operativo
+~$*.docx
+~$*.xlsx
+*.tmp
+.DS_Store
+Thumbs.db
+desktop.ini
